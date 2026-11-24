@@ -81,6 +81,7 @@
   },
   "seo": {
     "title": "TekGlove | Cornerstone Ephraim",
-    "description": "Design and frontend development for a six-product wearable technology ecosystem powered by hand-derived data and Smart Dorsal Sensor technology."
+    "description": "Design and frontend development for a six-product wearable technology ecosystem powered by hand-derived data and Smart Dorsal Sensor technology.",
+    "image": "/images/projects/tekglove-og.webp"
   }
 }

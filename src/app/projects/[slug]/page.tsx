@@ -27,7 +27,7 @@ export async function generateMetadata({
     title: project.seo.title,
     description: project.seo.description,
     path: `/projects/${project.slug}`,
-    image: project.cover.image,
+    image: project.seo.image ?? project.cover.image,
     imageAlt: project.cover.alt,
     type: "article",
     keywords: [
