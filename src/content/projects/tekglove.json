@@ -7,7 +7,7 @@
   "status": "Live",
   "role": "Frontend Engineer",
   "summary": "TekGlove is a wearable technology platform powered by a Smart Dorsal Sensor. Its ecosystem uses hand-derived data, artificial intelligence, gesture recognition, biometrics, and connected technology to support products across healthcare, sport, productivity, rehabilitation, security, and human-computer interaction.",
-  "shortDescription": "A scalable digital platform for an intelligent wearable ecosystem powered by hand-derived data and Smart Dorsal Sensor technology.",
+  "shortDescription": "A product website for AI-powered gloves that use hand movement and gestures as inputs.",
   "responsibilities": [
     "Frontend development",
     "Information architecture",
@@ -44,7 +44,7 @@
     ],
     "contribution": [
       "Built the frontend with Next.js, TypeScript, Tailwind CSS, and Motion.",
-      "Structured the information architecture around the Smart Dorsal Sensor and a six-product wearable ecosystem.",
+      "Built a shared structure for six product pages and used interactive diagrams to explain how the Smart Dorsal Sensor supports the AI-powered gloves.",
       "Developed product and content architecture, responsive layouts, design-system patterns, and motion implementation.",
       "Implemented accessibility improvements, SEO support, and verified waitlist infrastructure using Supabase, Resend, and Cloudflare Turnstile."
     ],

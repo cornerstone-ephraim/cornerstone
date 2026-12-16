@@ -1,13 +1,13 @@
 {
   "seo": {
     "title": "Cornerstone Ephraim | Product-minded Frontend Engineer",
-    "description": "Frontend engineer building modern interfaces, digital products, and experiences for startups, technology companies, and ambitious founders.",
+    "description": "Cornerstone Ephraim builds websites and interfaces for technology teams, including product experiences for AI-powered wearables.",
     "image": "/cornerstone.webp"
   },
   "hero": {
     "eyebrow": "Frontend engineer",
     "title": ["Building products,", "platforms, and digital", "experiences."],
-    "description": "Frontend engineer building modern interfaces, digital products, and experiences for startups, technology companies, and ambitious founders.",
+    "description": "I build websites and interfaces for technology teams, including TekGlove’s platform for AI-powered wearables.",
     "primaryAction": { "label": "View projects", "href": "/projects" },
     "secondaryAction": {
       "label": "Download resume",
@@ -20,7 +20,7 @@
       "Client work",
       "Product work",
       "Frontend engineering",
-      "Multiple industries"
+      "Websites for AI products"
     ]
   },
   "selectedWork": {

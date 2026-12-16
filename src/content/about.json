@@ -8,7 +8,8 @@
   "introduction": [
     "I am a frontend engineer who enjoys building products that feel simple, thoughtful, and reliable.",
     "Over the past few years, I have worked across fintech, education, consulting, industrial technology, and digital products. My work sits at the intersection of engineering, product thinking, and user experience.",
-    "I care about clean interfaces, scalable systems, and solving problems that matter."
+    "I care about clean interfaces, scalable systems, and solving problems that matter.",
+    "For TekGlove, I built the website for a family of AI-powered gloves. I used product pages and interactive diagrams to explain how the shared sensor uses hand movement and gestures across different products."
   ],
   "portrait": "/cornerstone.webp",
   "portraitAlt": "Portrait of Cornerstone Ephraim",
