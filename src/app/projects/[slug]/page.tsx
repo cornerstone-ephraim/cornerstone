@@ -4,6 +4,7 @@ import { ContactSection } from "@/components/sections/contact-section";
 import { ProjectDetail } from "@/components/project/project-detail";
 import { ProjectHero } from "@/components/project/project-hero";
 import { ProjectNavigation } from "@/components/project/project-navigation";
+import { KamonaShowcase } from "@/components/project/kamona/showcase";
 import {
   getAllProjects,
   getHomeContent,
@@ -55,6 +56,12 @@ export default async function ProjectPage({
     <>
       <ProjectHero project={project} />
       <ProjectDetail project={project} />
+      {project.componentShowcase && (
+        <KamonaShowcase
+          content={project.componentShowcase}
+          takeaways={project.caseStudy?.outcome ?? []}
+        />
+      )}
       <ProjectNavigation current={project} projects={projects} />
       <ContactSection content={getHomeContent().contact} />
     </>

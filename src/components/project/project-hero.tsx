@@ -20,9 +20,13 @@ export function ProjectHero({ project }: { project: ProjectContent }) {
         </Reveal>
         <Reveal className="mt-10 mb-14 grid gap-8 border-t border-ink-inverse/15 pt-8 md:grid-cols-4">
           {[
-            ["Industry", project.industry],
+            project.organization
+              ? ["Organisation", project.organization]
+              : ["Industry", project.industry],
             ["Role", project.role],
-            ["Status", project.status],
+            project.timeline
+              ? ["Timeline", project.timeline]
+              : ["Status", project.status],
           ].map(([label, value]) => (
             <div key={label}>
               <p className="font-mono text-[10px] tracking-[0.12em] text-ink-inverse/40 uppercase">

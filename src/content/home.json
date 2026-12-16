@@ -26,7 +26,7 @@
   "selectedWork": {
     "label": "Selected work",
     "heading": "Digital products and experiences built with clarity.",
-    "projectSlugs": ["tekglove", "kelvar-industries", "koroye"]
+    "projectSlugs": ["tekglove", "kelvar-industries", "koroye", "kamona-ui"]
   },
   "clientWork": {
     "label": "Client work",

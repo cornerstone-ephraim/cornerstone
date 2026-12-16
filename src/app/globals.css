@@ -486,6 +486,12 @@ main:focus {
     scroll-behavior: auto;
   }
 
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
   *,
   *::before,
   *::after {

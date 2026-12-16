@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
@@ -15,15 +15,9 @@ export function Reveal({
   delay?: number;
   blur?: boolean;
 }) {
-  const shouldReduceMotion = useReducedMotion();
-
-  if (shouldReduceMotion) {
-    return <div className={cn(className)}>{children}</div>;
-  }
-
   return (
     <motion.div
-      className={cn(className)}
+      className={cn("reveal", className)}
       initial={{ opacity: 0, y: 44, filter: blur ? "blur(10px)" : "none" }}
       whileInView={{ opacity: 1, y: 0, filter: "none" }}
       viewport={{ once: true, margin: "-10% 0px" }}

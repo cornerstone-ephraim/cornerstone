@@ -65,21 +65,25 @@ export function ProjectDetail({ project }: { project: ProjectContent }) {
               title="How the work was structured."
               items={caseStudy.approach}
             />
-            <CaseSection
-              label="Outcome"
-              title="What the experience became."
-              items={caseStudy.outcome}
-              large
-            />
+            {!project.componentShowcase && (
+              <CaseSection
+                label="Outcome"
+                title="What the experience became."
+                items={caseStudy.outcome}
+                large
+              />
+            )}
           </div>
         </div>
 
-        <Reveal>
-          <div className="mt-28 sm:mt-36">
-            <SectionLabel>Project image</SectionLabel>
-            <ProjectCover project={project} className="mt-10 aspect-[16/8]" />
-          </div>
-        </Reveal>
+        {!project.componentShowcase && (
+          <Reveal>
+            <div className="mt-28 sm:mt-36">
+              <SectionLabel>Project image</SectionLabel>
+              <ProjectCover project={project} className="mt-10 aspect-[16/8]" />
+            </div>
+          </Reveal>
+        )}
       </Container>
     </section>
   );

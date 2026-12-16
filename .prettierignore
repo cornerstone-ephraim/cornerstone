@@ -3,4 +3,6 @@ build
 .next
 out
 coverage
+test-results
+playwright-report
 bun.lock

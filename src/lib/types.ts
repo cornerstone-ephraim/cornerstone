@@ -101,13 +101,16 @@ export type NavigationContent = {
   footerDescription: string;
 };
 
-export type ProjectCategory = "Client Work" | "Product" | "Digital Experience";
+export type ProjectCategory =
+  "Client Work" | "Product" | "Digital Experience" | "Professional Experience";
 
 export type ProjectContent = {
   slug: string;
   title: string;
   category: ProjectCategory;
   industry: string;
+  organization?: string;
+  timeline?: string;
   website?: string;
   github?: string;
   status: string;
@@ -143,6 +146,19 @@ export type ProjectContent = {
     poster: string;
     label?: string;
     caption?: string;
+  };
+  componentShowcase?: {
+    metrics: Array<{ value: number; label: string }>;
+    components: Array<{
+      id: "password" | "pin" | "actions" | "cards" | "image";
+      title: string;
+      description: string;
+      details: string[];
+    }>;
+    architecture: Array<{ title: string; description: string }>;
+    testScenarios: string[];
+    documentation: string;
+    onboarding: string[];
   };
   seo: SeoContent;
 };

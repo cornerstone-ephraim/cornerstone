@@ -1,0 +1,144 @@
+{
+  "slug": "kamona-ui",
+  "title": "Kamona UI V2",
+  "category": "Professional Experience",
+  "industry": "Design System / Component Library",
+  "organization": "Moniepoint Inc.",
+  "timeline": "May 2024 to October 2024",
+  "status": "Internship",
+  "role": "Frontend Engineer Intern",
+  "summary": "During my internship at Moniepoint, I contributed five component families to Kamona UI V2, the shared design system for Moniepoint products.",
+  "shortDescription": "Five reusable component families, Storybook interaction tests, and a contributor onboarding guide for Moniepoint’s shared design system.",
+  "responsibilities": [
+    "Component development",
+    "Interaction testing",
+    "Developer documentation"
+  ],
+  "highlights": [
+    "Component composition",
+    "Design systems",
+    "Storybook interaction testing"
+  ],
+  "technologies": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Tailwind Variants",
+    "Storybook",
+    "React Context API"
+  ],
+  "caseStudy": {
+    "overview": [
+      "Building reusable interfaces for Moniepoint’s shared design system.",
+      "Kamona UI V2 gives product teams a common set of UI components. As a frontend engineering intern, I contributed to the existing library by developing five component families, documenting their variants in Storybook, and creating a walkthrough for new contributors."
+    ],
+    "contribution": [
+      "Developed Password Input, PIN Input, Action List, Card Action List, and Image.",
+      "Created interactive Storybook examples and documented typing, paste, and form submission tests for PIN Input.",
+      "Recorded a technical onboarding walkthrough and proposed weekly frontend knowledge-sharing sessions."
+    ],
+    "challenges": [
+      "A shared library needs to reduce repeated implementation and keep appearance and behaviour consistent across products. Each component still needs room for different layouts, configurations, and interaction requirements.",
+      "Developers need to discover the available options and see how each component behaves before integrating it into a product."
+    ],
+    "approach": [
+      "I built on existing inputs where possible and used typed props to describe supported options. Related fields and items shared state or configuration through React Context and hooks.",
+      "I used Tailwind Variants to keep styling decisions separate from interaction logic, and documented variants and behaviour in Storybook."
+    ],
+    "outcome": [
+      "Working on Kamona taught me to design component APIs for the developers who integrate them and interactions for the people who use them.",
+      "I learned how much maintainability depends on clear state ownership, realistic interaction tests, and documentation that helps another developer contribute. That combination is what draws me to design engineering."
+    ]
+  },
+  "componentShowcase": {
+    "metrics": [
+      { "value": 5, "label": "Reusable component families" },
+      { "value": 5, "label": "Storybook playgrounds" },
+      { "value": 3, "label": "Documented PIN Input test scenarios" },
+      { "value": 1, "label": "Developer onboarding guide" }
+    ],
+    "components": [
+      {
+        "id": "password",
+        "title": "Password Input",
+        "description": "I extended the existing TextInput so password entry could share its base API while adding a visibility toggle and live guidance.",
+        "details": [
+          "Configurable requirements used pattern matching and could appear inline or as a list.",
+          "Individual hints reported their validity through context, allowing the group to determine when all requirements were met."
+        ]
+      },
+      {
+        "id": "pin",
+        "title": "PIN Input",
+        "description": "I built a group of two to eight fields that behaved like one form value while allowing people to enter or edit a digit at a time.",
+        "details": [
+          "Context coordinated entry across fields, including focus progression, Backspace navigation, and pasting a complete PIN.",
+          "Size variants supported different layouts. Storybook covered typing, pasting, and form submission."
+        ]
+      },
+      {
+        "id": "actions",
+        "title": "Action List",
+        "description": "I built a composable list for single and multiple selection, with configurable item content and selectable or static rows.",
+        "details": [
+          "The group owned selection by default and exposed controllable state for parent workflows.",
+          "Context let items read and update selection while size and styling variants kept presentation consistent."
+        ]
+      },
+      {
+        "id": "cards",
+        "title": "Card Action List",
+        "description": "I built a card-based list with horizontal and vertical layouts and a consistent way to configure every card in the group.",
+        "details": [
+          "Shared context carried layout, size, and display type. Cards could show full content, icon and title, icon and subtitle, or icon only.",
+          "Tailwind Variants applied styles by slot, so the icon and text could adapt to the same configuration."
+        ]
+      },
+      {
+        "id": "image",
+        "title": "Image",
+        "description": "I built an image component with explicit loading, success, and error states for sources that might be slow or unavailable.",
+        "details": [
+          "Consumers could supply a custom loader, a fallback image, or a fallback component.",
+          "Fit and alignment variants let teams use the same component across different image containers."
+        ]
+      }
+    ],
+    "architecture": [
+      {
+        "title": "Typed configuration",
+        "description": "Props describe which behaviours, sizes, and variants consumers can configure."
+      },
+      {
+        "title": "Shared state",
+        "description": "A group can coordinate child fields or items through context and hooks. Consumers can own selection when the wider workflow needs it."
+      },
+      {
+        "title": "Rendering and styles",
+        "description": "Reusable base elements handle rendering. Slot-based variants apply a consistent configuration to each part."
+      }
+    ],
+    "testScenarios": [
+      "Typing digits and progressing through fields",
+      "Pasting a value across the fields",
+      "Submitting the assembled PIN through a form"
+    ],
+    "documentation": "I used Storybook to develop in isolation and give other engineers a way to try variants and states before integrating a component. The PIN Input scenarios exercised user interactions and form integration.",
+    "onboarding": [
+      "I recorded a walkthrough covering setup, dependency installation, GitLab workflows, rebasing, codebase orientation, and contribution guidelines. Senior engineers gave positive feedback on its clarity.",
+      "I proposed moving the frontend team’s knowledge-sharing sessions from monthly to weekly and focusing the topics on active projects. The team adopted the weekly cadence."
+    ]
+  },
+  "featured": true,
+  "order": 2,
+  "cover": {
+    "image": "/images/projects/kamona-ui.png",
+    "alt": "Original illustration of password, PIN, and selection controls for the Kamona case study",
+    "tone": "paper"
+  },
+  "seo": {
+    "title": "Kamona UI V2 Design System | Cornerstone Ephraim",
+    "description": "Frontend engineering contributions to Moniepoint’s Kamona UI V2 design system, including reusable React components, Storybook interaction tests, and a developer onboarding guide."
+  }
+}
