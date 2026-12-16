@@ -3,16 +3,30 @@ import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/ui/reveal";
 import type { HomeContent } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 export function ContactSection({
   content,
+  compact = false,
 }: {
   content: HomeContent["contact"];
+  compact?: boolean;
 }) {
+  const Content = compact ? "div" : Reveal;
   return (
-    <section className="bg-brand-accent py-24 text-ink-primary saturate-130 sm:py-32">
+    <section
+      className={cn(
+        "bg-brand-accent text-ink-primary saturate-130",
+        compact ? "py-12 sm:py-16" : "py-24 sm:py-32",
+      )}
+    >
       <Container>
-        <Reveal className="mt-16 grid gap-10 lg:grid-cols-[1fr_360px] lg:items-end">
+        <Content
+          className={cn(
+            "grid gap-8 lg:grid-cols-[1fr_360px] lg:items-end",
+            !compact && "mt-16 gap-10",
+          )}
+        >
           <h2 className="max-w-5xl text-[clamp(3.5rem,8vw,8rem)] leading-[0.88] font-medium tracking-[-0.065em]">
             {content.heading}
           </h2>
@@ -39,7 +53,7 @@ export function ContactSection({
               ) : null}
             </div>
           </div>
-        </Reveal>
+        </Content>
       </Container>
     </section>
   );

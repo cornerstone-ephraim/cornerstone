@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/ui/reveal";
 import type { ProjectContent } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 export function ProjectNavigation({
   current,
@@ -20,7 +21,12 @@ export function ProjectNavigation({
   const next = ordered[(currentIndex + 1) % ordered.length];
 
   return (
-    <section className="bg-canvas-light pb-28 text-ink-primary sm:pb-36">
+    <section
+      className={cn(
+        "bg-canvas-light text-ink-primary",
+        current.componentShowcase ? "pb-12 sm:pb-16" : "pb-28 sm:pb-36",
+      )}
+    >
       <Container>
         <Reveal>
           <div className="grid gap-4 border-t border-ink-primary/15 pt-8 md:grid-cols-2">

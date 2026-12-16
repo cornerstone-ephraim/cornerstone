@@ -107,16 +107,20 @@
     ],
     "architecture": [
       {
-        "title": "Typed configuration",
-        "description": "Props describe which behaviours, sizes, and variants consumers can configure."
+        "title": "Typed component API",
+        "description": "Props describe which behaviours and visual variants a consumer can configure."
       },
       {
-        "title": "Shared state",
-        "description": "A group can coordinate child fields or items through context and hooks. Consumers can own selection when the wider workflow needs it."
+        "title": "State and styles",
+        "description": "React Context coordinates shared state across related fields or items. Tailwind Variants resolves styles for each slot."
       },
       {
-        "title": "Rendering and styles",
-        "description": "Reusable base elements handle rendering. Slot-based variants apply a consistent configuration to each part."
+        "title": "Rendered component",
+        "description": "Reusable elements compose the slots into a component with a consistent appearance and behaviour."
+      },
+      {
+        "title": "Storybook testing",
+        "description": "Stories render configurations in isolation. Interaction tests exercise behaviours such as PIN entry and form submission."
       }
     ],
     "testScenarios": [

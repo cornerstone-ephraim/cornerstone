@@ -63,7 +63,10 @@ export default async function ProjectPage({
         />
       )}
       <ProjectNavigation current={project} projects={projects} />
-      <ContactSection content={getHomeContent().contact} />
+      <ContactSection
+        content={getHomeContent().contact}
+        compact={Boolean(project.componentShowcase)}
+      />
     </>
   );
 }

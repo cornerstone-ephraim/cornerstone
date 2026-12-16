@@ -1,4 +1,5 @@
 import { ArrowUpRight, Github } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { ProjectCover } from "@/components/project/project-cover";
@@ -62,13 +63,25 @@ export function ProjectHero({ project }: { project: ProjectContent }) {
             </div>
           )}
         </Reveal>
-        <Reveal>
-          <ProjectCover
-            project={project}
-            priority
-            className="aspect-[4/3] md:aspect-[16/8]"
+        {project.componentShowcase && project.cover.image ? (
+          <Image
+            src={project.cover.image}
+            alt={project.cover.alt}
+            width={1200}
+            height={630}
+            preload
+            sizes="(min-width: 1440px) 1360px, 100vw"
+            className="h-auto w-full rounded-3xl"
           />
-        </Reveal>
+        ) : (
+          <Reveal>
+            <ProjectCover
+              project={project}
+              priority
+              className="aspect-[4/3] md:aspect-[16/8]"
+            />
+          </Reveal>
+        )}
       </Container>
     </section>
   );

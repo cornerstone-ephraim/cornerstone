@@ -129,3 +129,17 @@ test("lists the case study and exposes project metadata", async ({ page }) => {
     ).toBeAttached();
   }
 });
+
+test("keeps the contact content readable with motion enabled", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.setViewportSize({ width: 375, height: 812 });
+  const heading = page.getByRole("heading", {
+    name: "Let’s build something meaningful.",
+  });
+  await heading.scrollIntoViewIfNeeded();
+  await expect(heading).toBeInViewport();
+  await expect(heading.locator("..")).toHaveCSS("opacity", "1");
+  await expect(heading.locator("..")).toHaveCSS("filter", "none");
+});

@@ -5,6 +5,7 @@ import { ProjectCover } from "@/components/project/project-cover";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionLabel } from "@/components/ui/section-label";
 import type { ProjectContent } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 export function ProjectDetail({ project }: { project: ProjectContent }) {
   const caseStudy = project.caseStudy ?? {
@@ -16,7 +17,14 @@ export function ProjectDetail({ project }: { project: ProjectContent }) {
   };
 
   return (
-    <section className="bg-canvas-light py-28 text-ink-primary sm:py-36">
+    <section
+      className={cn(
+        "bg-canvas-light text-ink-primary",
+        project.componentShowcase
+          ? "pt-20 pb-14 sm:pt-28 sm:pb-18"
+          : "py-28 sm:py-36",
+      )}
+    >
       <Container>
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.6fr] lg:items-start">
           <SectionLabel>Overview</SectionLabel>
@@ -46,7 +54,12 @@ export function ProjectDetail({ project }: { project: ProjectContent }) {
           </Reveal>
         ) : null}
 
-        <div className="grid gap-16 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
+        <div
+          className={cn(
+            "grid gap-16 lg:grid-cols-[1fr_1.2fr] lg:gap-20",
+            project.componentShowcase && "mt-10 sm:mt-14",
+          )}
+        >
           <Reveal>
             <StickyPanel
               project={project}
