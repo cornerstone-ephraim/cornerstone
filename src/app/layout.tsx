@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} | Product-minded Frontend Engineer`,
     description:
       "Frontend engineer building modern interfaces, digital products, and experiences for startups, technology companies, and ambitious founders.",
-    image: DEFAULT_SEO_IMAGE,
+    image: "/og-image.png",
     imageAlt: SITE_AUTHOR,
   }),
   metadataBase: new URL(SITE_URL),
