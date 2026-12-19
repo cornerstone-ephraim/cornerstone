@@ -1,5 +1,5 @@
 import Script from "next/script";
-import { DEFAULT_SEO_IMAGE, SITE_AUTHOR, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, SITE_AUTHOR, SITE_NAME, SITE_URL } from "@/lib/seo";
 
 export default function StructuredData() {
   const personSchema = {
@@ -31,7 +31,7 @@ export default function StructuredData() {
       "Tailwind CSS",
     ],
     email: "thecornerstoneephraim@gmail.com",
-    image: `${SITE_URL}${DEFAULT_SEO_IMAGE}`,
+    image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
   };
 
   const websiteSchema = {

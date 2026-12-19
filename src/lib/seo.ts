@@ -4,7 +4,6 @@ export const SITE_URL = "https://cornerstoneephraim.vercel.app";
 export const SITE_NAME = "Cornerstone Ephraim";
 export const SITE_AUTHOR = "Cornerstone Ephraim";
 export const SITE_TWITTER = "@4th_ephraim";
-export const DEFAULT_SEO_IMAGE = "/cornerstone-headshot.webp";
 export const DEFAULT_OG_IMAGE = "/og-image.png";
 
 const DEFAULT_KEYWORDS = [
@@ -34,7 +33,7 @@ export function buildMetadata({
   title,
   description,
   path = "/",
-  image = DEFAULT_SEO_IMAGE,
+  image = DEFAULT_OG_IMAGE,
   imageAlt = SITE_AUTHOR,
   keywords = [],
   type = "website",
