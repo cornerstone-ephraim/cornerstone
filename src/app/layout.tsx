@@ -35,12 +35,32 @@ export const metadata: Metadata = {
     imageAlt: SITE_AUTHOR,
   }),
   metadataBase: new URL(SITE_URL),
+  openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: `${SITE_NAME} | Product-minded Frontend Engineer`,
+    images: [
+      {
+        url: "/og-image.png", // e.g. "/og-image.png" in /public
+        width: 1200,
+        height: 630,
+        alt: SITE_AUTHOR,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og-image.png"], // e.g. "/og-image.png" in /public
+    title: `${SITE_NAME} | Product-minded Frontend Engineer`,
+    description:
+      "Frontend engineer building modern interfaces, digital products, and experiences for startups, technology companies, and ambitious founders.",
+  },
   icons: {
     icon: "/favicon.ico",
-    shortcut: "/favicon-32x32.png",
+    shortcut: "/favicon-32x32.pngg",
     apple: "/apple-touch-icon.png",
   },
-  manifest: "/site.webmanifest",
 };
 
 export default function RootLayout({

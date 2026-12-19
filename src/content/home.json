@@ -2,7 +2,7 @@
   "seo": {
     "title": "Cornerstone Ephraim | Product-minded Frontend Engineer",
     "description": "Cornerstone Ephraim builds websites and interfaces for technology teams, including product experiences for AI-powered wearables.",
-    "image": "/cornerstone.webp"
+    "image": "/cornerstone-headshot.webp"
   },
   "hero": {
     "eyebrow": "Frontend engineer",
@@ -14,7 +14,7 @@
       "href": "/docs/CORNERSTONE_EPHRAIM_RESUME.pdf",
       "external": true
     },
-    "portrait": "/cornerstone.webp",
+    "portrait": "/cornerstone-headshot.webp",
     "portraitAlt": "Cornerstone Ephraim",
     "trustSignals": [
       "Client work",
