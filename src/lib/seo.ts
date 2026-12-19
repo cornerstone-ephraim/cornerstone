@@ -73,7 +73,7 @@ export function buildMetadata({
     twitter: {
       card: "summary_large_image",
       creator: SITE_TWITTER,
-      title,
+      title: `${SITE_NAME} | Product-minded Frontend Engineer`,
       description,
       images: [
         {
