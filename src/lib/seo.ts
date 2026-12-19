@@ -5,6 +5,7 @@ export const SITE_NAME = "Cornerstone Ephraim";
 export const SITE_AUTHOR = "Cornerstone Ephraim";
 export const SITE_TWITTER = "@4th_ephraim";
 export const DEFAULT_SEO_IMAGE = "/cornerstone-headshot.webp";
+export const DEFAULT_OG_IMAGE = "/og-image.png";
 
 const DEFAULT_KEYWORDS = [
   "Cornerstone Ephraim",

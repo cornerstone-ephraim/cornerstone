@@ -8,7 +8,7 @@ import ScrollToTop from "@/components/layout/scroll-to-top";
 import StructuredData from "@/components/common/structured-data";
 import { getContactContent, getNavigationContent } from "@/lib/content";
 import {
-  DEFAULT_SEO_IMAGE,
+  DEFAULT_OG_IMAGE,
   SITE_AUTHOR,
   SITE_NAME,
   SITE_URL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} | Product-minded Frontend Engineer`,
     description:
       "Frontend engineer building modern interfaces, digital products, and experiences for startups, technology companies, and ambitious founders.",
-    image: "/og-image.png",
+    image: DEFAULT_OG_IMAGE,
     imageAlt: SITE_AUTHOR,
   }),
   metadataBase: new URL(SITE_URL),
